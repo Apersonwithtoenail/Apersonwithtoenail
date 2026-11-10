@@ -3,6 +3,7 @@
 Builder of small, focused Linux tools, hardware setups, and Python utilities.
 
 ## Desktop Apps
+
 | Project | Stack | Description |
 |---------|-------|-------------|
 | **[QuillInks](https://github.com/Apersonwithtoenail/QuillInks)** | GTK4 · Tkinter · Textual | Modern text editor with three frontend editions |
@@ -10,17 +11,26 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | **[ACSIIGIFER](https://github.com/Apersonwithtoenail/ACSIIGIFER)** | GTK3 · chafa | Play GIFs and videos as ASCII art in a GUI |
 
 ## Terminal Tools
+
 | Project | Stack | Description |
 |---------|-------|-------------|
 | **[TermFetch](https://github.com/Apersonwithtoenail/TermFetch)** | Python | System info dashboard with cava integration |
 | **[Lyrical](https://github.com/Apersonwithtoenail/Lyrical)** | Python · playerctl | Live synced lyrics for any MPRIS player |
-| **[Listenermerge](https://github.com/Apersonwithtoenail/Listenermerge)** | Python | Unify music history to ListenBrainz |
+| **[Listenermerge](https://github.com/Apersonwithtoenail/ListenerMerge)** | Python | Unify music history to ListenBrainz |
 | **[EchoHis](https://github.com/Apersonwithtoenail/EchoHis)** | Python | Time-capsule shell history tool |
 | **[Moodkonsole](https://github.com/Apersonwithtoenail/Moodkonsole)** | Python · cava | Konsole background hue shifts with music |
 | **[FamiliarGoof](https://github.com/Apersonwithtoenail/FamiliarGoof)** | Python | Reactive ASCII creature for the terminal |
 | **[wallflow](https://github.com/Apersonwithtoenail/wallflow)** | Python · mpv | Music-reactive live wallpaper |
 
+## Mobile / Android
+
+| Project | Stack | Description |
+|---------|-------|-------------|
+| **[YumaPlayer](https://github.com/Apersonwithtoenail/YumaPlayer)** | Kotlin | Fork — hybrid music client, Glassmorphism UI, Hi-Res FLAC |
+| **[moto-g13-unlock](https://github.com/Apersonwithtoenail/moto-g13-unlock)** | Docs | Bypass the broken Motorola site to unlock the Moto G13 bootloader |
+
 ## Hardware & Setup
+
 | Project | Stack | Description |
 |---------|-------|-------------|
 | **[Lenovo-G560-Kali-Setup](https://github.com/Apersonwithtoenail/Lenovo-G560-Kali-Setup)** | Bash · xrandr | 1080p dual-screen and audio automation for legacy hardware |
@@ -28,13 +38,17 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | **[tailscale-kali-remote](https://github.com/Apersonwithtoenail/tailscale-kali-remote)** | Tailscale · SSH | Access a Kali machine remotely from Termux |
 
 ## Meta
+
 | Project | Stack | Description |
 |---------|-------|-------------|
 | **[linux-apps](https://github.com/Apersonwithtoenail/linux-apps)** | Bash | One-command installer for all the above apps |
 
 ## Quick Install
-```bash
-git clone https://github.com/Apersonwithtoenail/linux-apps.git
-cd linux-apps
-./install-all.sh
-```
+
+    git clone https://github.com/Apersonwithtoenail/linux-apps.git
+    cd linux-apps
+    ./install-all.sh
+
+## Stack
+
+Python · GTK3 / GTK4 · Textual · Tkinter · Kotlin · Bash · ffmpeg · mpv
