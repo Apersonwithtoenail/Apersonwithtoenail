@@ -11,6 +11,7 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | **[ACSIIGIFER](https://github.com/Apersonwithtoenail/ACSIIGIFER)** | GTK3 · chafa | Play GIFs and videos as ASCII art in a GUI |
 
 ## Terminal Tools
+- **[chatlens](https://github.com/Apersonwithtoenail/chatlens)** — Zero-dependency Python CLI to search, read, and export AI chat-history JSON/JSONL dumps
 
 | Project | Stack | Description |
 |---------|-------|-------------|
@@ -23,6 +24,7 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | **[wallflow](https://github.com/Apersonwithtoenail/wallflow)** | Python · mpv | Music-reactive live wallpaper |
 
 ## Mobile / Android
+- **[moto-g13-mc-scrcpy](https://github.com/Apersonwithtoenail/moto-g13-mc-scrcpy)** — Low-latency UHID keyboard/mouse + raw USB audio scrcpy Game Mode for rooted Moto G13
 
 | Project | Stack | Description |
 |---------|-------|-------------|
