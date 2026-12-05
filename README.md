@@ -11,10 +11,10 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | **[ACSIIGIFER](https://github.com/Apersonwithtoenail/ACSIIGIFER)** | GTK3 · chafa | Play GIFs and videos as ASCII art in a GUI |
 
 ## Terminal Tools
-- **[chatlens](https://github.com/Apersonwithtoenail/chatlens)** — Zero-dependency Python CLI to search, read, and export AI chat-history JSON/JSONL dumps
 
 | Project | Stack | Description |
 |---------|-------|-------------|
+| **[chatlens](https://github.com/Apersonwithtoenail/chatlens)** | Python | Search, read, and export AI chat-history JSON/JSONL dumps |
 | **[TermFetch](https://github.com/Apersonwithtoenail/TermFetch)** | Python | System info dashboard with cava integration |
 | **[Lyrical](https://github.com/Apersonwithtoenail/Lyrical)** | Python · playerctl | Live synced lyrics for any MPRIS player |
 | **[Listenermerge](https://github.com/Apersonwithtoenail/ListenerMerge)** | Python | Unify music history to ListenBrainz |
@@ -24,10 +24,10 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | **[wallflow](https://github.com/Apersonwithtoenail/wallflow)** | Python · mpv | Music-reactive live wallpaper |
 
 ## Mobile / Android
-- **[moto-g13-mc-scrcpy](https://github.com/Apersonwithtoenail/moto-g13-mc-scrcpy)** — Low-latency UHID keyboard/mouse + raw USB audio scrcpy Game Mode for rooted Moto G13
 
 | Project | Stack | Description |
 |---------|-------|-------------|
+| **[moto-g13-mc-scrcpy](https://github.com/Apersonwithtoenail/moto-g13-mc-scrcpy)** | Bash · scrcpy · ADB | Low-latency UHID + raw audio Game Mode for rooted Moto G13 |
 | **[YumaPlayer](https://github.com/Apersonwithtoenail/YumaPlayer)** | Kotlin | Fork — hybrid music client, Glassmorphism UI, Hi-Res FLAC |
 | **[moto-g13-unlock](https://github.com/Apersonwithtoenail/moto-g13-unlock)** | Docs | Bypass the broken Motorola site to unlock the Moto G13 bootloader |
 
