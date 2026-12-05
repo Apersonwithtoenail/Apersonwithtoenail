@@ -28,7 +28,7 @@ Builder of small, focused Linux tools, hardware setups, and Python utilities.
 | Project | Stack | Description |
 |---------|-------|-------------|
 | **[moto-g13-mc-scrcpy](https://github.com/Apersonwithtoenail/moto-g13-mc-scrcpy)** | Bash · scrcpy · ADB | Low-latency UHID + raw audio Game Mode for rooted Moto G13 |
-| **[YumaPlayer](https://github.com/Apersonwithtoenail/YumaPlayer)** | Kotlin | Fork — hybrid music client, Glassmorphism UI, Hi-Res FLAC |
+| **[Sudoic-Player](https://github.com/Apersonwithtoenail/Sudoic-Player)** | Kotlin | Fork — hybrid music client, Glassmorphism UI, Hi-Res FLAC |
 | **[moto-g13-unlock](https://github.com/Apersonwithtoenail/moto-g13-unlock)** | Docs | Bypass the broken Motorola site to unlock the Moto G13 bootloader |
 
 ## Hardware & Setup
