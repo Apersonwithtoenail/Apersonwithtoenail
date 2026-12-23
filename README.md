@@ -1,10 +1,18 @@
-# Apersonwithtoenail
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Apersonwithtoenail&fontSize=42&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Kavish%20%C2%B7%20FOSS%20Builder%20%C2%B7%20Linux%20%26%20Android&descSize=16&descAlignY=58&descColor=7aa2f7" width="100%" alt="Header Banner" />
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/Apersonwithtoenail?style=flat-square&label=Followers)](https://github.com/Apersonwithtoenail)
-[![Sudoic Release](https://img.shields.io/github/v/release/Apersonwithtoenail/Sudoic-Player?style=flat-square&label=Sudoic-Player)](https://github.com/Apersonwithtoenail/Sudoic-Player/releases/latest)
-[![License: GPL v3](https://img.shields.io/badge/Focus-Open%20Source%20%26%20FOSS-3DDC84?style=flat-square)](https://github.com/Apersonwithtoenail?tab=repositories)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Building+Sudoic-Player+%E2%80%94+Liquid+Glass+%26+10-band+DSP;Crafting+lightweight+Linux+%26+PipeWire+audio+tools;Shipping+OmniFetch%2C+SystemEQ+%26+terminal+utilities;Small%2C+fast%2C+open-source+software." alt="Typing SVG" />
+</p>
 
-Builder of small, focused Linux tools, Android music/audio apps, hardware setups, and Python utilities.
+<p align="center">
+  <a href="https://github.com/Apersonwithtoenail"><img src="https://img.shields.io/github/followers/Apersonwithtoenail?style=for-the-badge&color=7aa2f7&labelColor=1a1b27&logo=github" alt="Followers" /></a>
+  <a href="https://github.com/Apersonwithtoenail/Sudoic-Player/releases/latest"><img src="https://img.shields.io/github/v/release/Apersonwithtoenail/Sudoic-Player?style=for-the-badge&color=bb9af7&labelColor=1a1b27&label=Sudoic-Player" alt="Sudoic Release" /></a>
+  <a href="https://github.com/Apersonwithtoenail?tab=repositories"><img src="https://img.shields.io/badge/Focus-Open%20Source%20%26%20FOSS-9ece6a?style=for-the-badge&labelColor=1a1b27" alt="FOSS" /></a>
+</p>
+
+---
 
 ## Audio & Media Suite
 
@@ -68,10 +76,20 @@ cd linux-apps
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Apersonwithtoenail&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apersonwithtoenail&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Apersonwithtoenail&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apersonwithtoenail&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" height="150" alt="Top Languages" />
 </p>
 
-## Stack
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Apersonwithtoenail&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak" />
+</p>
 
-Python · Kotlin · Jetpack Compose · Media3 · PipeWire · GTK3 / GTK4 · Textual · Tkinter · Bash · ffmpeg · mpv
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,kotlin,androidstudio,linux,bash,git,gtk&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%" alt="Footer Wave" />
+</p>
