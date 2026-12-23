@@ -1,5 +1,9 @@
 # Apersonwithtoenail
 
+[![GitHub followers](https://img.shields.io/github/followers/Apersonwithtoenail?style=flat-square&label=Followers)](https://github.com/Apersonwithtoenail)
+[![Sudoic Release](https://img.shields.io/github/v/release/Apersonwithtoenail/Sudoic-Player?style=flat-square&label=Sudoic-Player)](https://github.com/Apersonwithtoenail/Sudoic-Player/releases/latest)
+[![License: GPL v3](https://img.shields.io/badge/Focus-Open%20Source%20%26%20FOSS-3DDC84?style=flat-square)](https://github.com/Apersonwithtoenail?tab=repositories)
+
 Builder of small, focused Linux tools, Android music/audio apps, hardware setups, and Python utilities.
 
 ## Audio & Media Suite
@@ -60,6 +64,13 @@ git clone https://github.com/Apersonwithtoenail/linux-apps.git
 cd linux-apps
 ./install-all.sh
 ```
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Apersonwithtoenail&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apersonwithtoenail&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+</p>
 
 ## Stack
 
